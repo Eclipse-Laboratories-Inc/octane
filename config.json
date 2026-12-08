@@ -1,5 +1,5 @@
 {
-    "rpcUrl": "https://eclipse.lgns.net/",
+    "rpcUrl": "https://mainnetbeta-rpc.eclipse.xyz",
     "maxSignatures": 5,
     "returnSignature": true,
     "lamportsPerSignature": 15000,
